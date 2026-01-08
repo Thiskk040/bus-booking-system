@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Performance Test Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        .stats { margin-bottom: 20px; padding: 15px; background: #f5f5f5; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Performance Test Results</h1>
+        <div class="stats">
+            <p><strong>URL:</strong> http://localhost:5004/api/bookings/provinces</p>
+            <p><strong>Duration:</strong> 10.02s</p>
+            <p><strong>Connections:</strong> 10</p>
+            <p><strong>Total Requests:</strong> 20277</p>
+            <p><strong>Average Latency:</strong> 4.51ms</p>
+            <p><strong>Requests/Sec:</strong> 2028</p>
+        </div>
+        <canvas id="latencyChart"></canvas>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('latencyChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Min', 'p50', 'p75', 'p90', 'p99', 'Max'],
+                datasets: [{
+                    label: 'Latency (ms)',
+                    data: [
+                        3,
+                        4,
+                        5,
+                        6,
+                        8,
+                        72
+                    ],
+                    backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Milliseconds' }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+    

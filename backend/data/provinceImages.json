@@ -1,0 +1,26 @@
+[
+    {
+        "province": "Chiang Mai",
+        "image": "/img/chiangmai.jpg"
+    },
+    {
+        "province": "Phuket",
+        "image": "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "province": "Khon Kaen",
+        "image": "/img/khonkaen.jpg"
+    },
+    {
+        "province": "Chonburi",
+        "image": "/img/chonburi.jpg"
+    },
+    {
+        "province": "Nakhon Ratchasima",
+        "image": "/img/korat.jpg"
+    },
+    {
+        "province": "Surat Thani",
+        "image": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=80"
+    }
+]
